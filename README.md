@@ -1,4 +1,4 @@
-# Weather Notifier 🌤️
+﻿# Weather Notifier 🌤️
 
 A Node.js application that fetches real-time weather data and sends automated notifications via email and SMS.
 
@@ -31,8 +31,8 @@ A Node.js application that fetches real-time weather data and sends automated no
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd weather-notifier
+   git clone https://github.com/muhammadhozaif/weather-email-sms-notifier.git
+   cd weather-email-sms-notifier
    ```
 
 2. **Install dependencies**
@@ -83,13 +83,13 @@ The app will:
 ## Project Structure
 
 ```
-weather-notifier/
+weather-email-sms-notifier/
 ├── .env.example       # Environment variables template
 ├── .gitignore         # Git ignore rules
 ├── script.js          # Main application code
 ├── package.json       # Dependencies and scripts
 ├── package-lock.json  # Dependency lock file
-└── log.txt           # Activity logs (auto-generated)
+└── log.txt            # Activity logs (auto-generated)
 ```
 
 ## How It Works
@@ -98,5 +98,3 @@ weather-notifier/
 2. **Email Notifications:** Sends formatted weather updates via Mailtrap SMTP
 3. **SMS Notifications:** Sends weather alerts using Twilio's messaging API
 4. **Logging:** All activities are logged with timestamps to `log.txt`
-
-
